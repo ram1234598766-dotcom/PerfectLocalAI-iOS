@@ -9,7 +9,8 @@
 
 ## ✨ Features
 
-- 🚀 **3B+ Parameter Models** - Phi-3 Mini (3.8B), Gemma 2B, Phi-2, TinyLlama
+- 🚀 **18 AI Models (1B-12B)** - From TinyLlama 1.1B to Mistral NeMo 12B
+- ⭐ **1B to 12B Parameters** - Tiny (1-2B), Small (2-4B), Medium (4-8B), Large (10-12B)
 - 📱 **Universal App** - Native support for iPhone & iPad
 - 🔒 **100% Offline** - No internet required after model download
 - ⚡ **Fast Inference** - llama.cpp engine optimized for Apple Neural Engine
@@ -17,6 +18,7 @@
 - 🎯 **Smart Recommendations** - Suggests best model based on your device
 - 🎨 **SwiftUI** - Beautiful native UI with iOS design patterns
 - 🔄 **Background Downloads** - Download models even with app in background
+- 🛡️ **Background Stability** - Keeps app running during long AI tasks
 
 ## 📥 Installation
 
@@ -36,12 +38,22 @@ cd PerfectLocalAI-iOS
 
 ## 🤖 Available Models
 
-| Model | Size | Parameters | Best For |
-|-------|------|------------|----------|
-| ⭐ **Phi-3 Mini** | 2.3 GB | 3.8B | All-purpose |
-| TinyLlama | 640 MB | 1.1B | Older devices |
-| Gemma 2B | 1.1 GB | 2B | Daily tasks |
-| Phi-2 | 1.3 GB | 2.7B | Math, logic |
+### Quick Picks:
+- **⭐ Best Overall**: Phi-3 Mini 3.8B (4GB+ RAM)
+- **💰 Best Budget**: Phi-2 2.7B (3GB RAM)
+- **🚀 Best Premium**: Llama 3 8B (6GB+ RAM)
+- **⚡ Fastest**: TinyLlama 1.1B (2GB RAM)
+
+**Full library includes 18 models from 1.1B to 12B parameters!**
+
+| Category | Models | Size Range | Best For |
+|----------|--------|------------|----------|
+| 🔹 Tiny (1-2B) | 5 models | 0.64-1.2 GB | Old devices, speed |
+| 🔸 Small (2-4B) ⭐ | 4 models | 1.3-2.6 GB | Best balance |
+| 🔶 Medium (4-8B) | 7 models | 2.4-4.7 GB | High quality |
+| 🔺 Large (10-12B) | 2 models | 6.2-6.8 GB | Premium devices |
+
+📚 **See complete list**: [Model Library Guide](../MODEL-LIBRARY-GUIDE.md)
 
 ## 🏃 Quick Start
 
